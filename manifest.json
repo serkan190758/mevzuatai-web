@@ -1,0 +1,17 @@
+{
+  "name": "MevzuatAI — Polis & Amir Mevzuat ve Hukuk Asistanı",
+  "short_name": "MevzuatAI",
+  "description": "60 Resmi Mevzuat (4.219 Madde), 444 Doğrulanmış Yargıtay & Danıştay Kararı, İki Modlu Hukuk Asistanı, 7068 Muhakkik Raporu ve Olay Yönetimi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F8FC",
+  "theme_color": "#0F2557",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230F2557'/%3E%3Cpath d='M64 18L28 32v30.4c0 24.4 15.4 47.2 36 53.6 20.6-6.4 36-29.2 36-53.6V32L64 18zm-5 66L42 67l6.6-6.6 10.4 10.4 22.4-22.4 6.6 6.6L59 84z' fill='%23E9BF63'/%3E%3C/svg%3E",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}

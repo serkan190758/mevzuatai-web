@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "appVersionCode": 15,
+  "appVersionName": "1.2.0",
+  "releaseTag": "v1.2.0-b15",
+  "releasedAt": "2026-12-30T08:07:22Z",
+  "releaseNotes": "Sürüm v1.2.0 (Derleme #15): 60 Resmî Mevzuat (4219 madde), 784 Doğrulanmış Yargıtay & Danıştay Kararı, Uygulama İçi Otomatik Delta Veri & APK Güncelleme, Kararlarda Kaldığın Yerden Devam Et ve Temiz Sesli Okuma.",
+  "apkUrl": "https://github.com/serkan190758/mevzuatai-web/releases/download/v1.2.0-b15/MevzuatAI-v15.apk",
+  "apkFileName": "MevzuatAI-v15.apk",
+  "apkSizeBytes": 25302128,
+  "apkSha256": "b29a04a9b7a1183061f01aae0670c2a82a525ddb40b62271f0c2dcd8d50fcdeb",
+  "dataVersion": "4b8de42eb4d9a4f7",
+  "dataBaseUrl": "https://serkan190758.github.io/mevzuatai-web/data/",
+  "stats": {
+    "lawCount": 60,
+    "articleCount": 4219,
+    "precedentCount": 784
+  },
+  "files": [
+    {
+      "path": "catalog.json",
+      "sha256": "7c88daf42c5dbe4c3e84bd587f0bd021c0539f21ef3b0f1c2b5beb5a655e8f6f",
+      "size": 36077
+    },
+    {
+      "path": "court_precedents.json",
+      "sha256": "706f8b776f1741c3173da39e98b5f9470fa430f17ff7d98cf16967f640feac53",
+      "size": 1387260
+    },
+    {
+      "path": "ai_knowledge_index.json",
+      "sha256": "0804d84463881fdce1835a031a53917290bcf7c3c47120e949b248a723ea4246",
+      "size": 3795323
+    },
+    {
+      "path": "laws/adli_kolluk_yon.json",
+      "sha256": "9117ae268a6fe0e883b1fefe9a9eba1e76ebcf5b1d56831e3fb6770e31666061",
+      "size": 20528
+    },
+    {
+      "path": "laws/adli_onleme_arama.json",
+      "sha256": "3c2e9c15b2a479f6eaf1ca1d5cae4268924766b3a85d26af109868f52cc7e311",
+      "size": 56240
+    },
+    {
+      "path": "laws/adli_sicil_5352.json",
+      "sha256": "077e1de4b823bc21afec27629126d27c284581fd8f6469ddcc098b222f3bbfca",
+      "size": 18937
+    },
+    {
+      "path": "laws/aile_6284.json",
+      "sha256": "7c3fcbcaccf8e62d43f6db77cb269abe1c9ec1fef3139240b78b501f77b10ce3",
+      "size": 32596
+    },
+    {
+      "path": "laws/aile_6284_yon.json",
+      "sha256": "216be0e46cddf1fb91e972f6ec19f944d7ffe1d85314cd252d2b31d9662176e9",
+      "size": 60973
+    },
+    {
+      "path": "laws/anayasa_2709.json",
+      "sha256": "e3881599edda0ad5bfd4e2dba163c05b5ab8bb127a64998886adf64f74ae09d6",
+      "size": 228309
+    },
+    {
+      "path": "laws/av_tufek_2521.json",
+      "sha256": "b7b861bf05831089b132603fd23e374f24210699e4de37c6606076e08aca151e",
+      "size": 20208
+    },
+    {
+      "path": "laws/bahis_7258.json",
+      "sha256": "46c6a802a5c81d0c59e76b73249fa360a5a7be7f3999a4a18ada408eeb0d72f2",
+      "size": 9507
+    },
+    {
+      "path": "laws/beden_muayene_yon.json",
+      "sha256": "ed1aba1520ed32b72680d8ef11e834664dc1d8a2742f157a2a95ce0e953d5ae8",
+      "size": 23252
+    },
+    {
+      "path": "laws/bekciler_7245.json",
+      "sha256": "95f785527c160e60912f494dcf51f2f08febf9041b0ce8601146746119b052fd",
+      "size": 19500
+    },
+    {
+      "path": "laws/bilgi_edinme_4982.json",
+      "sha256": "063af9c6eb59c7bcb5b479faa77c825b2a6c8966433036f9deec7d7462f6b6c7",
+      "size": 23767
+    },
+    {
+      "path": "laws/cevik_kuvvet_yon.json",
+      "sha256": "6d8b1f11d723979fbd4ddc9e00d95d0d770904828691330b12b15add04b935b8",
+      "size": 48446
+    },
+    {
+      "path": "laws/ceza_infaz_5275.json",
+      "sha256": "cdb1fca3fb897c29eab370e3cabfb756cd94e36efffe28d72bab531b64cd7a73",
+      "size": 220857
+    },
+    {
+      "path": "laws/cmk_5271.json",
+      "sha256": "542de4ed980ded028ed8810554c1f98c113cbed1197a59de0d25618c5a2fe885",
+      "size": 403654
+    },
+    {
+      "path": "laws/cocuk_5395.json",
+      "sha256": "581d9b60247a4e35ffaf391bfc5b5b8e5ec35f3fbb3914c5fc4f603c135a0275",
+      "size": 80908
+    },
+    {
+      "path": "laws/devlet_arsiv_yon.json",
+      "sha256": "4ef5b0f5578aec9a6df9c7f63dc734b001f032cac95c809831e326cf56f1f9fa",
+      "size": 38093
+    },
+    {
+      "path": "laws/dilekce_3071.json",
+      "sha256": "7098bc102872044d8419d5c071c3e393a529b659d3a13949d4ca780c96b9336d",
+      "size": 6012
+    },
+    {
+      "path": "laws/disiplin_7068.json",
+      "sha256": "4a627caa6f2762d2d2fb47746e612996743c994048fc4ea9ec6c2dad94d65752",
+      "size": 87151
+    },
+    {
+      "path": "laws/dmk_657.json",
+      "sha256": "28ef7c2165e1ad131801d29ec6a2976589320af0f57556187e6f9c94d0072a7f",
+      "size": 448932
+    },
+    {
+      "path": "laws/egm_cocuk_sube_yon.json",
+      "sha256": "3f659589f5c701d299bf937445d21a7f35eaeaea7a1c5db7dca7822473c9deed",
+      "size": 39324
+    },
+    {
+      "path": "laws/egm_performans_yon.json",
+      "sha256": "9748c75aa63679008a775869efee997725f5e6e7052acb6e414ac39d468afdc0",
+      "size": 45728
+    },
+    {
+      "path": "laws/egm_saglik_yon.json",
+      "sha256": "34d97a028390892328db0dc4603f928d4a8c53bcba4bf21466025ea8a7a7baa3",
+      "size": 57997
+    },
+    {
+      "path": "laws/egm_teftis_yon.json",
+      "sha256": "6a0887512fe425aee0d9cd54e55f61566c6e1e15535ea1fab2e649e8424c0fd6",
+      "size": 66815
+    },
+    {
+      "path": "laws/emniyet_atama_yon.json",
+      "sha256": "9f77740098173c2c5e7862c3a397463c9d126df55e978a713042d0b76ec40b38",
+      "size": 75468
+    },
+    {
+      "path": "laws/emniyet_kimlik_yon.json",
+      "sha256": "2a8f10698fe73817e5d8b62c2ba7ea716d78c9cb49c5ed366107917ccbd90263",
+      "size": 25847
+    },
+    {
+      "path": "laws/emniyet_kiyafet_yon.json",
+      "sha256": "9a807b6c41752f1ae6ac9c567b518761a4c11724ca25af8addfc00987673809d",
+      "size": 82826
+    },
+    {
+      "path": "laws/etk_3201.json",
+      "sha256": "42ee4da36bcbb546804042ff106acaa18529a9d8be2981c988b949feb603639f",
+      "size": 108071
+    },
+    {
+      "path": "laws/gizlilik_belge_yon.json",
+      "sha256": "9810a0ab5c6cc731d09c83a8c302c7a40635b490141c5d39389fb68359fd15b0",
+      "size": 67217
+    },
+    {
+      "path": "laws/il_idaresi_5442.json",
+      "sha256": "02d5bfcc1a410d82dd9af5500668b7e147f1356e84a6bcb345103f7eabdd14bd",
+      "size": 71629
+    },
+    {
+      "path": "laws/internet_5651.json",
+      "sha256": "13a7dbbd360147f084526c92b86dd8e1ffe68a6bcbb1cae86f520c15a22fbdef",
+      "size": 67956
+    },
+    {
+      "path": "laws/iyuk_2577.json",
+      "sha256": "5628539c3228c15742dd9df60011ed177c8d89fab5f839d474760638fe5cff65",
+      "size": 104047
+    },
+    {
+      "path": "laws/kabahatler_5326.json",
+      "sha256": "0cf26f120559fc335206b9a3b041b823470d5708ec6fe70eadeec2480f990fbc",
+      "size": 52325
+    },
+    {
+      "path": "laws/kacakcilik_5607.json",
+      "sha256": "784718a59882941c7cfde23175aeb5353377e2f41428f3d17900b54093fab8d3",
+      "size": 63464
+    },
+    {
+      "path": "laws/kimlik_1774.json",
+      "sha256": "59641d7b192c16215308301c2bbe75a7c1f5c87593161f1b46445cb56cf52937",
+      "size": 18722
+    },
+    {
+      "path": "laws/kolluk_gozetim_6713.json",
+      "sha256": "fbdb8dffaf48ce5baab77f44f1c6268f69c17203d579ab70efb1ab9f6dc5c5e4",
+      "size": 23503
+    },
+    {
+      "path": "laws/kvkk_6698.json",
+      "sha256": "2dd622d50ed46c7b6aaad507fe4b532c8c857ffbc01eddfa75a5e0619ecae45d",
+      "size": 56348
+    },
+    {
+      "path": "laws/mal_bildirimi_3628.json",
+      "sha256": "767cfc484645dfcefd283c389bf522309b00ad57cffb8897e6c355f490cbdbcd",
+      "size": 22230
+    },
+    {
+      "path": "laws/ozel_guvenlik_5188.json",
+      "sha256": "b8b7923f2755e90afdbd098ea90a705a86f120c6ba25519aabc0c064070d2e42",
+      "size": 33179
+    },
+    {
+      "path": "laws/ozel_guvenlik_yon.json",
+      "sha256": "fb519313a5e19df15f887e84c139116025df90ee33519cdf8ce4ca2ff78b9198",
+      "size": 67754
+    },
+    {
+      "path": "laws/paem_yon.json",
+      "sha256": "80e5c9730486eaafdd838a1ac97ad71902016671b07e29b9ef796fc1dfa62f74",
+      "size": 65362
+    },
+    {
+      "path": "laws/pvsk_2559.json",
+      "sha256": "d5f16b02721b096919814db2550037e444c77cdeb524ad28deb125bb13b006b2",
+      "size": 53330
+    },
+    {
+      "path": "laws/resmi_yazisma_yon.json",
+      "sha256": "e0a747402c8d525be516999928ea901c2b0c42da831fc12b01e5cbe9c51f07e5",
+      "size": 56055
+    },
+    {
+      "path": "laws/rutbe_terfi_yon.json",
+      "sha256": "b8e4aa55cbf60593f7a7e5e58ae4d428967ddf67c255e9a3737f253ee18c64d2",
+      "size": 42113
+    },
+    {
+      "path": "laws/silah_6136.json",
+      "sha256": "82cd2f55fefaf9e6162ec80bbee0d37e4b06565fc1a26c59b8c87a62e5b3fcc3",
+      "size": 58200
+    },
+    {
+      "path": "laws/silah_6136_yon.json",
+      "sha256": "19f19183fc0046ae53c8c159005c442d9c56d349cc8e0ea8c1eef2d49b6b4b77",
+      "size": 144351
+    },
+    {
+      "path": "laws/spor_6222.json",
+      "sha256": "6e144454156ff8bdf76dc27f8f5526186ea65345d4ac62e8e441d65ac91b49f0",
+      "size": 47025
+    },
+    {
+      "path": "laws/suc_esyasi_yon.json",
+      "sha256": "d26aef0f85f477aa7b8e67e055798d922fb133228c970a0043c089e725a2792e",
+      "size": 44614
+    },
+    {
+      "path": "laws/suc_gelirleri_5549.json",
+      "sha256": "eda2ad1f1811fa29538ba580020473b1f40446da5b19bf089a1c62efe41be4ab",
+      "size": 32611
+    },
+    {
+      "path": "laws/tanik_koruma_5726.json",
+      "sha256": "f95e289b174853eef4824f297c91e28c92d46148508166f016412fdceb9c581c",
+      "size": 29597
+    },
+    {
+      "path": "laws/tck_5237.json",
+      "sha256": "99addb2109261f66290d905b79fc50b650c4b97fb2f88374f0b10edd2c488655",
+      "size": 359540
+    },
+    {
+      "path": "laws/tebligat_7201.json",
+      "sha256": "3e88fcf413feb7e0a4bfcb3227fa924f942b68b3425eb728c1ae491aa0baf6b3",
+      "size": 47673
+    },
+    {
+      "path": "laws/tmk_3713.json",
+      "sha256": "ae41b50ce210850156ba16610d8a978004bdfe838dfef34d1a395c28a4362fb5",
+      "size": 80145
+    },
+    {
+      "path": "laws/toplanti_2911.json",
+      "sha256": "6fa41189df9f5f5751148b4c1fb36e444d3f8ca45520b5dc9d58aaaca2697276",
+      "size": 37895
+    },
+    {
+      "path": "laws/toplanti_2911_yon.json",
+      "sha256": "8272fd3d391bfbb7ec25ab399f7e7b1064185bfceb7b24395d1f5df9264bc94a",
+      "size": 35428
+    },
+    {
+      "path": "laws/trafik_2918.json",
+      "sha256": "479c15071b228520fd7373b84b7e137e20069e895e3a5975f272dccfa45959e8",
+      "size": 313321
+    },
+    {
+      "path": "laws/trafik_yon.json",
+      "sha256": "423a274c487ab8e9b06446c259e96075dad4a2d2c5c1e3f4e66f78390e376c71",
+      "size": 386016
+    },
+    {
+      "path": "laws/uyusturucu_2313.json",
+      "sha256": "6435f0604648d63fc95bfdf2914736719b43b219e27e2f1ac30271d7b30a2e64",
+      "size": 24940
+    },
+    {
+      "path": "laws/yabancilar_6458.json",
+      "sha256": "9b01827d2204ee7cdc8e7873928b257fcc0b1e2acfd2c0aead16c4fa443af858",
+      "size": 147420
+    },
+    {
+      "path": "laws/yakalama_ifade_yon.json",
+      "sha256": "88703a672c6b1605a10961eec7184d172448d723fb6a5320c16397825b2b06d9",
+      "size": 49020
+    },
+    {
+      "path": "laws/yargilama_4483.json",
+      "sha256": "8c6d79e4fda69af4e0b05ff19fd2e8915869f5b91148ce04dc094b95b5c6383a",
+      "size": 20042
+    }
+  ]
+}
